@@ -1,170 +1,170 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8">
-<meta name="robots" content="noindex,nofollow">
+<html lang="ko">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>샘플 결과 — Plasma Agent Platform</title>
+<meta name="description" content="예시 요청 세 가지의 설비 제안서 요약, RF 매칭, 엔진 계산 결과. 모두 설치 전 예측값입니다.">
+<meta property="og:title" content="Plasma Agent Platform">
+<meta property="og:description" content="예시 요청 세 가지의 설비 제안서 요약, RF 매칭, 엔진 계산 결과. 모두 설치 전 예측값입니다.">
+<link rel="canonical" href="https://plasmaagentplatform.com/ko/samples.html">
+<link rel="alternate" hreflang="ko" href="https://plasmaagentplatform.com/ko/samples.html">
+<link rel="alternate" hreflang="en" href="https://plasmaagentplatform.com/samples.html">
+<link rel="alternate" hreflang="x-default" href="https://plasmaagentplatform.com/samples.html">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
-  html,body{margin:0;background:#f4f6f9;color:#0f1b33;font-family:"Noto Sans KR",sans-serif;-webkit-font-smoothing:antialiased}
-  .wrap{max-width:1100px;margin:0 auto;padding:40px 20px 60px}
-  .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:8px}
-  .eyebrow{font-size:13px;letter-spacing:.26em;color:#6b7891;font-weight:600}
-  .lang{font-size:14px;letter-spacing:.1em;color:#8a94a8;font-weight:600} .lang a{color:#0e9a93;text-decoration:none}
-  h1{margin:6px 0 10px;font-size:clamp(28px,4.5vw,44px);line-height:1.15;letter-spacing:-.02em;font-weight:700}
-  .sub{font-size:16px;line-height:1.7;color:#3b465c;max-width:760px;margin:0 0 28px}
-  .card{background:#fff;border-radius:16px;padding:18px;margin:0 0 22px;box-shadow:0 6px 24px rgba(15,27,51,.06)}
-  .card img,.card video{width:100%;height:auto;display:block;border-radius:10px;background:#fff}
-  figcaption{margin-top:12px} figcaption b{display:block;font-size:17px;margin-bottom:4px} figcaption span{font-size:14px;line-height:1.65;color:#3b465c}
-  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-  @media(max-width:760px){.grid{grid-template-columns:1fr}}
-  .ask{background:#0f1b33;color:#fff;border-radius:16px;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:8px}
-  .ask b{font-size:17px} .ask a{color:#2fc4bc;text-decoration:none;font-weight:600}
-  .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;color:#8a94a8;margin-top:28px;border-top:1px solid #dfe4ec;padding-top:14px}
-  .foot a{color:inherit}
-  .match{padding:24px 24px 22px}
-  .match .k{font-size:12px;letter-spacing:.24em;color:#0e9a93;font-weight:700;margin-bottom:6px}
-  .match h2{margin:0 0 8px;font-size:clamp(22px,3vw,30px);letter-spacing:-.01em;line-height:1.2}
-  .match p.lead{margin:0 0 16px;font-size:15px;line-height:1.7;color:#3b465c;max-width:820px}
-  .match figure{margin:0 0 18px}
-  .mgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-  @media(max-width:760px){.mgrid{grid-template-columns:1fr}}
-  .mbox{background:#f4f6f9;border-radius:12px;padding:14px 16px}
-  .mbox h3{margin:0 0 8px;font-size:15px}
-  .mbox table{width:100%;border-collapse:collapse;font-size:14px;color:#3b465c}
-  .mbox td{padding:6px 0;border-top:1px solid #dfe4ec;vertical-align:top}
-  .mbox td.n{text-align:right;color:#0f1b33;font-weight:700;white-space:nowrap;padding-left:12px}
-  .mbox p{margin:6px 0 0;font-size:13.5px;line-height:1.6;color:#3b465c}
-  .tag{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 8px;margin-right:6px}
-  .ok{background:#d5eeec;color:#0b7a74} .nv{background:#e4e8ef;color:#5a6680}
-  .st td{font-size:13.5px}
-  .st .tag{width:104px;text-align:center;box-sizing:border-box;margin-right:8px}
-  @media(min-width:1150px){.st td,.st td.n{white-space:nowrap}}
-  .jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-  .jump a{font-size:13.5px;font-weight:600;color:#0f1b33;text-decoration:none;background:#fff;border:1px solid #d9dfe8;border-radius:999px;padding:6px 14px}
-  .jump a b{color:#0e9a93;margin-right:6px}
-  .flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:0 0 18px;padding:0;list-style:none}
-  .flow li{background:#0f1b33;color:#fff;border-radius:12px;padding:12px 14px}
-  .flow li.you{background:#0e9a93}
-  .flow i{display:block;font-style:normal;font-size:11px;letter-spacing:.16em;font-weight:700;opacity:.75;margin-bottom:4px}
-  .flow b{display:block;font-size:15.5px;line-height:1.3}
-  .flow span{display:block;font-size:12.5px;line-height:1.5;opacity:.85;margin-top:4px}
-  @media(max-width:860px){.flow{grid-template-columns:1fr}}
-  .mgrid+.mgrid{margin-top:18px}
-  #p1 .mbox td.n{white-space:normal}
-  .note{margin:16px 0 0;font-size:13.5px;line-height:1.6;color:#6b7891}
-  .sec{margin:34px 0 16px}
-  .sec .k{font-size:12px;letter-spacing:.24em;color:#0e9a93;font-weight:700;margin-bottom:6px}
-  .sec h2{margin:0 0 8px;font-size:clamp(22px,3vw,30px);letter-spacing:-.01em;line-height:1.2}
-  .sec p{margin:0;font-size:15px;line-height:1.7;color:#3b465c;max-width:820px}
-  .rtab td.n{white-space:normal;min-width:40%}
-  .rtab td.n .tag{margin:2px 0 0 8px}
-  .mbox{min-width:0}
-  .rtab td small{display:block;color:#6b7891;font-size:12.5px;margin-top:2px}
-  .tag.no{background:#f6e3d9;color:#9a4a1c}
-  .mbox ul{margin:4px 0 0;padding-left:18px;font-size:14px;line-height:1.7;color:#3b465c}
-</style></head><body><div class="wrap">
-  <div class="top"><div><div class="eyebrow">PLASMA AGENT PLATFORM · 샘플 결과</div></div><div class="lang"><a href="/samples.html">EN</a> · KO</div></div>
-  <h1>무엇을 받게 되나</h1>
-  <p class="sub">이 면에는 세 가지가 있습니다 — 공정 목표에서 나온 설비 제안서, RF 매칭 결과, 그리고 그 밑에서 물리 엔진이 계산하는 것. 모든 결과는 실험 전의 시뮬레이션이며, 확정은 귀사 설비에서 합니다.</p>
-  <nav class="jump"><a href="#etch"><b>1</b>식각 예시 — 목표에서 설비 제안서까지</a><a href="#rf"><b>2</b>RF 매칭</a><a href="#engine"><b>3</b>밑에서 도는 엔진</a></nav>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-logo" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#0F1B33"/><path d="M7 12c3-4 15-4 18 0" stroke="#2FC4BC" stroke-width="2" fill="none" stroke-linecap="round"/><ellipse cx="16" cy="17" rx="7" ry="3.2" fill="#7C6CF0" opacity=".85"/><path d="M8 23h16" stroke="#E8ECF3" stroke-width="2" stroke-linecap="round"/></symbol>
+ <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></symbol>
+ <symbol id="i-spec" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11l2 2 4-4M9 17h7"/></symbol>
+ <symbol id="i-coil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 9h18"/><circle cx="6" cy="5.5" r="1.6"/><circle cx="10" cy="5.5" r="1.6"/><circle cx="14" cy="5.5" r="1.6"/><circle cx="18" cy="5.5" r="1.6"/><path d="M4 21h16M6 12c2 3 10 3 12 0"/><ellipse cx="12" cy="15" rx="6" ry="2" opacity=".5"/></symbol>
+ <symbol id="i-pattern" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 8h4v12h3V8h3v12h3V8h3v12h4"/><path d="M2 20h20" opacity=".5"/><path d="M7.5 3v3M13.5 3v3M19.5 3v3" stroke-dasharray="1.5 1.5"/></symbol>
+ <symbol id="i-match" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><circle cx="16" cy="12" r="5"/><path d="M12 3a9 9 0 0 0 0 18" opacity=".45"/></symbol>
+ <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
+ <symbol id="i-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="9" width="18" height="12" rx="1.5"/><path d="M7 9V5h10v4M8 15h3M14 15h2"/></symbol>
+ <symbol id="i-loop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7H8a4 4 0 0 0 0 8h1"/><path d="M17 4l3 3-3 3"/></symbol>
+ <symbol id="i-ml" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10h8v18h4V10h4v15h4V10h10"/><path d="M11 28h4M19 25h4" stroke-width="3"/></symbol>
+ <symbol id="i-profile" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h10l2 22h4l2-22h10"/><path d="M16 30l-3-6" stroke-dasharray="2 2"/></symbol>
+ <symbol id="i-cd" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 6v24M26 6v24"/><path d="M13 9h10M14 27h8" /><path d="M13 9l2-2M13 9l2 2M23 9l-2-2M23 9l-2 2"/></symbol>
+ <symbol id="i-mask" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="8" width="10" height="6"/><rect x="22" y="8" width="10" height="6"/><path d="M4 14v16h10V14M22 14v16h10V14" opacity=".5"/><path d="M18 4v6" stroke-dasharray="2 2"/></symbol>
+ <symbol id="i-gas" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="12" r="5"/><circle cx="25" cy="11" r="4"/><circle cx="18" cy="25" r="6"/><path d="M15 15l2 5M22 14l-2 6"/></symbol>
+ <symbol id="i-mc" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h9v20h10V10h9"/><path d="M18 3l-3 9 5 6-4 8" stroke-dasharray="2 2"/><circle cx="16" cy="26" r="2" fill="currentColor"/></symbol>
+ <symbol id="i-gate" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 4l12 5v9c0 7-5 12-12 14C11 30 6 25 6 18V9z"/><path d="M12 18l4 4 8-8"/></symbol>
+ <symbol id="i-run" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="6" width="28" height="22" rx="3"/><path d="M9 14h6M9 20h10M23 13l4 3-4 3"/></symbol>
+ <symbol id="i-db" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="18" cy="8" rx="11" ry="4"/><path d="M7 8v18c0 2.2 4.9 4 11 4s11-1.8 11-4V8M7 17c0 2.2 4.9 4 11 4s11-1.8 11-4"/></symbol>
+ <symbol id="i-src" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 12h24"/><circle cx="10" cy="7" r="2"/><circle cx="18" cy="7" r="2"/><circle cx="26" cy="7" r="2"/><path d="M8 30h20M9 16c3 6 15 6 18 0"/></symbol>
+ <symbol id="i-0d" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="18" r="12"/><circle cx="18" cy="18" r="3" fill="currentColor"/><path d="M18 6v4M18 26v4M6 18h4M26 18h4"/></symbol>
+ <symbol id="i-radial" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 28h28"/><path d="M5 24C10 10 26 10 31 24"/><path d="M18 28V14" stroke-dasharray="2 2"/></symbol>
+</svg>
+<header class="top"><div class="wrap">
+ <a class="brand" href="./">Plasma Agent Platform<small>plasmaagentplatform.com</small></a>
+ <nav class="nav">
+  <a class="hide-s on" href="samples.html">샘플 결과</a>
+  <a class="hide-s" href="about.html">소개</a>
+  <a class="lang" href="../samples.html">EN</a>
+  <a class="btn" href="mailto:jheecho1@naver.com">목표 보내기</a>
+ </nav>
+</div></header>
+<main>
+<section class="hero" style="padding-bottom:20px"><div class="wrap">
+ <div class="intro">
+  <div class="eyebrow">샘플 결과</div>
+  <h1>설비 제안서 첫 장, 그리고 그 밑의 계산</h1>
+  <p class="lead">예시 요청 세 가지의 설비 제안서 요약, RF 매칭 결과, 엔진이 계산하는 것. 모든 값은 설치 전 예측값이며, 확정은 귀사 설비에서 합니다. 설비 제안서 전체는 비밀유지계약 뒤 드립니다.</p>
+  <div class="modgrid jump"><a class="m2 rv" href="#pulse" style="text-decoration:none;color:inherit"><svg><use href="#i-pattern"/></svg><span class="tg">바로 가기</span><b>12 nm · 바이어스 펄스</b></a><a class="m2 rv" href="#trench" style="text-decoration:none;color:inherit"><svg><use href="#i-mc"/></svg><span class="tg">바로 가기</span><b>산화막 트렌치 · 두 단계</b></a><a class="m2 rv" href="#flat" style="text-decoration:none;color:inherit"><svg><use href="#i-coil"/></svg><span class="tg">바로 가기</span><b>평판 식각 · 구조 비교</b></a><a class="m2 rv" href="#rf" style="text-decoration:none;color:inherit"><svg><use href="#i-match"/></svg><span class="tg">바로 가기</span><b>RF 매칭</b></a><a class="m2 rv" href="#engine" style="text-decoration:none;color:inherit"><svg><use href="#i-0d"/></svg><span class="tg">바로 가기</span><b>엔진 결과</b></a></div>
+ </div>
+</div></section>
 
-  <section class="card match" id="etch">
-    <div class="k">예시 요청 · 게이트 Poly-Si 건식 식각</div>
-    <h2>공정 목표만 주시면, 설비 제안서까지</h2>
-    <p class="lead">300 mm 게이트 다결정 실리콘 건식 식각 — ICP 소스와 웨이퍼 바이어스. 받은 것은 식각률 · 선택비 · 불균일도 · 압력 목표와 가스 · 바이어스 주파수 · 척 조건뿐이었습니다. 소스 구조 세 가지와 바이어스 주파수 두 가지(13.56 · 2 MHz)를 계산해 비교하고, 목표를 모두 만족한 운전 조건 193개 가운데 추천 구조와 레시피를 골랐습니다. 요청에서 제안서까지 약 하루. 아래는 제안서 첫 장입니다.</p>
-    <ol class="flow">
-      <li><i>1</i><b>귀사 목표</b><span>공정 · 막 · 목표 수치</span></li>
-      <li><i>2</i><b>요구 스펙 확인서</b><span>값마다 출처를 붙여 확인</span></li>
-      <li><i>3</i><b>설비 제안서</b><span>구조 · RF 매칭 · 추천 레시피</span></li>
-      <li><i>4</i><b>공정 윈도우</b><span>목표를 만족하는 운전 범위</span></li>
-      <li class="you"><i>5</i><b>귀사 설비에서 확정</b><span>설치 뒤 확인 절차</span></li>
-    </ol>
-    <div class="mgrid">
-      <div class="mbox">
-        <h3>귀사 목표와 예측값 — 추천: 평판형 이중 코일 + 바이어스 2 MHz</h3>
-        <table class="rtab"><tr><td>Poly-Si 식각률<small>목표 150 nm/min 이상</small></td><td class="n">378 nm/min<span class="tag ok">만족</span></td></tr><tr><td>Si : SiO₂ 선택비<small>목표 30 : 1 이상</small></td><td class="n">38.3 : 1<span class="tag ok">만족</span></td></tr><tr><td>식각률 불균일도<small>목표 2.5 % 이하</small></td><td class="n">1.57 %<span class="tag ok">만족</span></td></tr><tr><td>공정 압력<small>목표 4–7 mTorr</small></td><td class="n">7 mTorr<span class="tag ok">만족</span></td></tr><tr><td>코일 단자 전압<small>목표 2000 V rms 미만</small></td><td class="n">1281 V rms<span class="tag ok">만족</span></td></tr><tr><td>매처 효율<small>목표 0.85 초과</small></td><td class="n">소스 0.956 · 바이어스 0.945<span class="tag ok">만족</span></td></tr><tr><td>웨이퍼 입사 이온 에너지<small>목표 100–420 eV(참고)</small></td><td class="n">212 eV<span class="tag nv">참고 · 범위 안</span></td></tr><tr><td>척<small>목표 ESC 바이어스 척(가열식)</small></td><td class="n">ESC 바이어스 척 · 가열식 넣지 않음<span class="tag no">미충족</span></td></tr></table>
-      </div>
-      <div class="mbox">
-        <h3>제안서에 들어 있는 것</h3>
-        <ul>
-          <li>소스 구조 세 안의 비교 — 형식 · 챔버 · 창 · 코일</li>
-          <li>소스 매처 + 분배기, 바이어스 주파수별 바이어스 매처와 매칭 창</li>
-          <li>추천 레시피와 구조 · 주파수별 레시피</li>
-          <li>공정 윈도우 — 압력 · 소스 전력 · 바이어스 전력 공간</li>
-          <li>계산하지 않은 항목은 미충족 · 예측 범위 밖으로 표시</li>
-        </ul>
-        <p>모든 값은 설치 전 예측값입니다. 척 가열은 이번 설계에 넣지 않아 미충족으로 적었고, CD · 형상 · 양산 항목은 예측 범위 밖입니다. 방법을 보이기 위한 예시 요청이며 실제 의뢰가 아닙니다.</p>
-        <p><b>설비 제안서 전체(HW 구조 · 매칭 네트워크 · 레시피 · 공정 윈도우)는 비밀유지계약 뒤 드립니다.</b></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="card match" id="rf">
-    <div class="k">요청 · RF 매칭</div>
-    <h2>플라즈마에서 매처 사양까지</h2>
-    <p class="lead">같은 플라즈마 계산으로 운전 범위 전체의 매처 출력 임피던스, 스미스 차트 위의 매칭 창, 배선 가이드, 그리고 매처 사양(가변 커패시터 범위·정격·발열·효율)을 오차 폭과 함께 범위로 냅니다. 코일 사이 전력 분배와 매처 손실은 플라즈마로 되돌아가 서로 맞을 때까지 계산됩니다.</p>
-    <figure>
-      <video autoplay loop muted playsinline poster="../assets/demo_match_v310x_poster.jpg">
-        <source src="../assets/demo_match_v310x.mp4" type="video/mp4">
-      </video>
-      <figcaption><b>화면 녹화 — 압력 → 전류비 → 매칭 창 → 배선 가이드</b><span>평판 이중 코일 ICP, N₂. 압력을 바꾸면 예측값과 제안서 오차 폭이 갱신되고, Inner/Outer 전류비를 바꾸면 분배기 해가 다시 풀립니다. 매칭 창은 운전점 17개를 덮고, 마지막 장면에서 배선 가이드와 전용 매처 사양이 그려집니다. 약 25초, 빠르게 재생, 무음. 모델 세부와 가정한 회로 값은 가렸습니다.</span></figcaption>
-    </figure>
-    <div class="mgrid">
-      <div class="mbox">
-        <h3>제안서에 쓰는 오차 폭</h3>
-        <table>
-          <tr><td>코일 전류(같은 공급 전력)</td><td class="n">±10 %</td></tr>
-          <tr><td>매처 출력 임피던스(원통형 솔레노이드, N₂ 저압)</td><td class="n">±15 %</td></tr>
-          <tr><td>매처 위치(부품 값이 정해진 매처)</td><td class="n">±12 %p</td></tr>
-          <tr><td>매처 효율(추정)</td><td class="n">±5 %p</td></tr>
-          <tr><td>부품 정격(kV · A rms)</td><td class="n">설계 범위로 제시</td></tr>
-        </table>
-        <p>참고 근거: 장비별 보정 없이 원통형 실장비와 블라인드 대조 — 코일 전류 ±2~5 %, 매처 출력 임피던스 ±11 %(일부 구성).</p>
-      </div>
-      <div class="mbox">
-        <h3>지금 상태</h3>
-        <table class="st">
-          <tr><td><span class="tag ok">실장비 대조</span>원통형 솔레노이드·이중코일</td><td class="n">참고 근거</td></tr>
-          <tr><td><span class="tag nv">기본형 완성</span>평판형·CCP 매처 사양</td><td class="n">귀사 설비에서 확정</td></tr>
-        </table>
-        <p>계산 범위: 완전 매칭을 가정, 바이어스(척) 매처는 위 식각 예시에서 설계했습니다. 새 장비는 실측 전에 예측을 기록해 두고, 드리는 절차대로 귀사 설비에서 대조합니다.</p>
-        <p><b>매처 사양서 샘플 전체는 비밀유지계약 뒤 공유합니다.</b></p>
-      </div>
-    </div>
-  </section>
-
-  <div class="sec" id="engine"><div class="k">엔진 · PLASMA AGENT</div><h2>밑에서 엔진이 계산하는 것</h2><p>0-D 물리 엔진의 계산 결과 네 장과 화면 녹화 하나. 전부 일반 설계·정규화 값이며, 추세는 문헌·실측과 대조해 ±20 % 안, 절대 밀도는 ×0.5~1.2 범위입니다.</p></div>
-
-  <figure class="card">
-    <video autoplay loop muted playsinline poster="../assets/demo_mix_poster_v391.jpg">
-      <source src="../assets/demo_mix_sweep_v391.mp4" type="video/mp4">
-      <img src="../assets/demo_mix_sweep_v391.gif" alt="화면 녹화 — 혼합 Ar/N₂/H₂: 분배비와 가스비를 바꾸면 분포·이온·라디칼이 함께 바뀐다">
-    </video>
-    <figcaption><b>화면 녹화 — 혼합 Ar/N₂/H₂: 분배비와 가스비를 바꾸면 분포·이온·라디칼이 함께 바뀐다</b><span>평판 이중 코일 ICP, Ar/N₂/H₂ 혼합, 20 mTorr, 1.5 kW. Inner/Outer 분배비(10 → 50 → 90 %)를 바꾸면 반경 분포가, 이어서 H₂·Ar 유량을 바꾸면 전자온도·전자밀도·지배 이온·해리도, 양이온 조성, 라디칼(N₂(v)·N·H)이 약 0.3초 만에 함께 갱신됩니다. 25초, 무음. 치수·계수 패널은 가렸습니다.</span></figcaption>
-  </figure>
-
-  <div class="grid">
-    <figure class="card">
-      <img src="../assets/F1_power_split_profile.png" alt="F-1 · 분배비 → 기판면 플럭스 분포" loading="lazy">
-      <figcaption><b>F-1 · 분배비 → 기판면 플럭스 분포</b><span>이중 코일 ICP, N₂ 10 mTorr, 1.5 kW. 다이얼 하나(Inner 몫 10/50/90 %)로 중심 볼록 ↔ 가장자리 볼록을 오갑니다. 50 % 중심값으로 정규화. 설계 선별과 구매 사양의 기준.</span></figcaption>
-    </figure>
-    <figure class="card">
-      <img src="../assets/F2_pressure_power_sweep.png" alt="F-2 · 압력·파워 스윕 → Te, nₑ 추세 지도" loading="lazy">
-      <figcaption><b>F-2 · 압력·파워 스윕 → Te, nₑ 추세 지도</b><span>176개 운전점, 점당 0.3초. 전자온도는 절대값(대조 ±0.3 eV), 전자밀도는 10 mTorr / 1.5 kW 기준점 대비 비. 공정 창을 미리 본다는 것이 이런 뜻입니다.</span></figcaption>
-    </figure>
-    <figure class="card">
-      <img src="../assets/F3_icp_vs_ccp.png" alt="F-3 · 같은 조건에서 ICP vs CCP" loading="lazy">
-      <figcaption><b>F-3 · 같은 조건에서 ICP vs CCP</b><span>Ar 20 mTorr, 500 W. 평판 ICP(ICP = 1) 대비 평행판 CCP 13.56 MHz: 전자온도 ×0.31, 기판 평균 이온 에너지 ×4.1, 기판 이온 선속 ×0.22. 소스 4형식이 한 인터페이스이므로 같은 조건에서 바로 비교됩니다. CCP 전자온도는 이중온도 모델의 유효 온도.</span></figcaption>
-    </figure>
-    <figure class="card">
-      <img src="../assets/F4_treatment_map.png" alt="F-4 · 플라즈마 처리 맵 (예시)" loading="lazy">
-      <figcaption><b>F-4 · 플라즈마 처리 맵 (예시)</b><span>Process Models — 분배 A(중심 가중) / B(가장자리 가중)의 13점(1-4-8) 상대 처리량, 최대값 = 1. 불균일도 3 % 대 7 %. 실측으로 보정한 모델 예시이며 절대 농도·시간은 표시하지 않습니다.</span></figcaption>
-    </figure>
+<section id="pulse" class="band"><div class="wrap">
+ <div class="sec-head"><div><div class="eyebrow">예시 1 · 12 nm급 게이트 Poly-Si · 패턴</div><h2>연속 바이어스로는 목표를 함께 맞출 수 없었습니다</h2></div>
+ <p class="lead">종횡비 18.7의 좁은 공간. 패턴 몬테카를로로 판정하니 연속 바이어스에서는 목표를 함께 만족한 조건이 없었고, 소스는 연속 · 바이어스만 펄스로 운전하면 레시피 5개가 나왔습니다.</p></div>
+ <div class="split" style="grid-template-columns:1fr 1.7fr;align-items:start">
+  <div class="rv" style="display:grid;gap:12px">
+   <svg viewBox="0 0 300 200" role="img" style="width:100%;height:auto;display:block">
+<rect x="0" y="0" width="300" height="200" fill="#0E1628" rx="12"/>
+<rect x="96" y="150" width="196" height="22" fill="#2B3A57"/>
+<g fill="#3E5C8A"><rect x="104" y="70" width="44" height="80"/><rect x="174" y="70" width="44" height="80"/><rect x="244" y="70" width="44" height="80"/></g>
+<g fill="#8892A6"><rect x="104" y="44" width="44" height="26"/><rect x="174" y="44" width="44" height="26"/><rect x="244" y="44" width="44" height="26"/></g>
+<g fill="none" stroke="#FFD08A" stroke-width="1.2"><path d="M148 32 h26 M148 28 v8 M174 28 v8"/><path d="M96 44 v26 M92 44 h8 M92 70 h8"/><path d="M96 72 v78 M92 72 h8 M92 150 h8"/></g>
+<g font-size="11" fill="#E8ECF3" font-family="Noto Sans KR,sans-serif"><text x="161" y="22" text-anchor="middle">공간 12 nm</text>
+<text x="86" y="54" text-anchor="end" fill="#C9D2E2" font-weight="700">마스크</text><text x="86" y="68" text-anchor="end" fill="#9FB0CC">SiO₂ 80 nm</text>
+<text x="86" y="106" text-anchor="end" fill="#C9D2E2" font-weight="700">식각 막</text><text x="86" y="120" text-anchor="end" fill="#9FB0CC">Poly-Si 144 nm</text>
+<text x="196" y="190" text-anchor="middle" fill="#7FE0D9">AR 18.7</text></g>
+<g fill="#78F0E6"><rect x="160" y="0" width="2" height="10"><animate attributeName="y" values="0;140" dur="3.6s" repeatCount="indefinite"/></rect><rect x="230" y="0" width="2" height="10"><animate attributeName="y" values="0;140" dur="3.6s" begin="1.8s" repeatCount="indefinite"/></rect></g>
+</svg>
+   <div class="card" style="padding:16px"><svg viewBox="0 0 300 120" role="img" style="width:100%;height:auto;display:block">
+<g font-size="11" fill="var(--soft)" font-family="Noto Sans KR,sans-serif"><text x="0" y="14">소스 RF — 연속</text><text x="0" y="74">바이어스 RF — 펄스(켜짐 · 꺼짐)</text></g>
+<path d="M0 36 q5 -12 10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0 t10 0" fill="none" stroke="#5B4FC4" stroke-width="1.6"/>
+<path d="M0 108 h0 v-22 h60 v22 h60 v-22 h60 v22 h60 v-22 h60 v22" fill="none" stroke="#B2551E" stroke-width="2"><animate attributeName="stroke-dasharray" values="0,700;700,0" dur="5s" repeatCount="indefinite"/></path>
+</svg></div>
+   <div class="case" style="padding:16px" data-toggle='{"lo":{"er":92.2,"ml":4.8,"cd":0.84,"pass":false,"note":"미달 — 식각률 부족 · 마스크 위 쌓임"},"rc":{"er":106.3,"ml":6.4,"cd":0.75,"pass":true,"note":"통과 — 마스크 선택비 86 : 1(깎임)"},"hi":{"er":120.5,"ml":8.0,"cd":0.77,"pass":true,"note":"통과 — 마스크 선택비 48 : 1(깎임)"}}' data-start="rc"><div class="k">펄스 듀티 마진</div><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="small muted">펄스 듀티</span><div class="toggle"><button data-k="lo">낮춤</button><button data-k="rc">레시피</button><button data-k="hi">높임</button></div></div>
+   <div class="bars" style="margin-top:4px">
+    <div class="bar" data-m="er" data-max="140" data-lim="100" data-dir="ge" data-u=""><span>식각률 ≥ 100</span><div class="t"><i></i><u style="left:71.4%"></u></div><span class="v"></span></div>
+    <div class="bar" data-m="ml" data-max="12" data-lim="9" data-dir="le" data-u=" %"><span>ML ≤ 9 %</span><div class="t"><i></i><u style="left:75%"></u></div><span class="v"></span></div>
+    <div class="bar" data-m="cd" data-max="1.3" data-lim="1" data-dir="le" data-u=" nm"><span>CD 변화 ≤ 1</span><div class="t"><i></i><u style="left:76.9%"></u></div><span class="v"></span></div>
+   </div>
+   <p class="verdict small" style="margin:0"></p>
+   <div class="foot">척 온도 양 끝 · 나쁜 쪽 값 · 세로 선 = 목표</div></div>
   </div>
+  <div class="rv"><p class="small muted" style="margin:0 0 8px">추천: 원통형 이중 코일(안쪽 솔레노이드 + 바깥 적층 루프) + 바이어스 2 MHz · 소스 연속, 바이어스만 펄스 · 목표 만족 레시피 5개</p><table class="res"><tr><th>항목</th><th>귀사 목표</th><th>예측값(설치 전)</th><th>판정</th></tr><tr><td>Poly-Si 식각률</td><td>100 nm/min 이상</td><td class="n">109 nm/min</td><td><span class="ok">만족</span></td></tr><tr><td>Si : SiO₂</td><td>20 : 1 이상</td><td class="n">85.9 : 1</td><td><span class="ok">만족</span></td></tr><tr><td>식각률 불균일도</td><td>2.5 % 이하</td><td class="n">0.98 %</td><td><span class="ok">만족</span></td></tr><tr><td>공정 압력</td><td>4–20 mTorr</td><td class="n">12 mTorr</td><td><span class="ok">만족</span></td></tr><tr><td>Micro-loading</td><td>9 % 이하</td><td class="n">6.4 %</td><td><span class="ok">만족</span></td></tr><tr><td>형상 각</td><td>89° 이상</td><td class="n">89.9°</td><td><span class="ok">만족</span></td></tr><tr><td>CD 변화(바닥 − 윗면)</td><td>1 nm 이하</td><td class="n">0.7 nm</td><td><span class="ok">만족</span></td></tr><tr><td>코일 단자 전압(설계 기준)</td><td>창이 깎이지 않는 상한 1515 V rms 미만</td><td class="n">935 V rms</td><td><span class="ok">만족</span></td></tr><tr><td>ESC 온도</td><td>50 ± 1 °C</td><td class="n">49 · 51 °C 양 끝에서 계산</td><td><span class="ok">만족</span></td></tr><tr><td>매처 효율(설계 기준)</td><td>0.85 초과</td><td class="n">소스 0.968 · 바이어스 0.968</td><td><span class="ok">만족</span></td></tr><tr><td>이온 에너지(참고)</td><td>100–420 eV</td><td class="n">294 eV</td><td><span class="ref">참고 · 범위 안</span></td></tr><tr><td>바이어스 주파수</td><td>13.56 · 2 MHz</td><td class="n">2 MHz 추천 — 13.56 MHz는 목표를 함께 만족한 조건 없음</td><td><span class="ok">만족</span></td></tr><tr><td>척</td><td>가열식 ESC 바이어스 척</td><td class="n">ESC 바이어스 척 · 가열식은 이번 설계에서 다루지 않음</td><td><span class="ref">설계 범위 밖</span></td></tr></table></div>
+ </div>
+</div></section>
 
+<section id="trench"><div class="wrap">
+ <div class="sec-head"><div><div class="eyebrow">예시 2 · 구리 배선 산화막 트렌치</div><h2>마스크 열기와 주 식각, 두 단계를 같은 구조로</h2></div>
+ <p class="lead">단계마다 가스 세트와 판정 기준을 따로 정하고, 두 단계 모두 목표를 만족한 소스 구조만 제안합니다. 측벽은 중합막 쌓임에서 이온 · 불소 제거를 뺀 순 쌓임으로 판정합니다.</p></div>
+ <div class="split" style="grid-template-columns:1fr 1.7fr;align-items:start">
+  <div class="rv" style="display:grid;gap:12px"><svg viewBox="0 0 300 150" role="img" style="width:100%;height:auto;display:block">
+<rect width="300" height="150" rx="12" fill="#0E1628"/>
+<g font-family="Noto Sans KR,sans-serif" font-size="11"><text x="16" y="22" fill="#E8ECF3" font-weight="700">① 마스크 열기</text><text x="166" y="22" fill="#E8ECF3" font-weight="700">② 주 식각</text>
+<text x="16" y="38" fill="#FFB066">O₂ / N₂</text><text x="166" y="38" fill="#9C92F0">CFₓ 계열</text></g>
+<g transform="translate(16,50)"><rect x="0" y="40" width="120" height="50" fill="#3E5C8A"/><rect x="0" y="22" width="120" height="18" fill="#5C5048"/><rect x="0" y="12" width="120" height="10" fill="#8892A6"/>
+<rect x="45" y="12" width="30" height="10" fill="#0E1628"/><rect x="45" y="22" width="30" height="18" fill="#0E1628"><animate attributeName="height" values="0;18;18" dur="5s" repeatCount="indefinite"/></rect></g>
+<path d="M142 95 h16" stroke="#7FE0D9" stroke-width="2"/><text x="146" y="88" fill="#7FE0D9" font-size="12">→</text>
+<g transform="translate(166,50)"><rect x="0" y="40" width="120" height="50" fill="#3E5C8A"/><rect x="0" y="22" width="120" height="18" fill="#5C5048"/>
+<rect x="45" y="22" width="30" height="18" fill="#0E1628"/><rect x="45" y="40" width="30" height="40" fill="#0E1628"><animate attributeName="height" values="0;40;40" dur="5s" repeatCount="indefinite"/></rect></g>
+</svg>
+   <div class="metrics" style="margin:0"><div class="metric"><svg><use href="#i-ml"/></svg><div><b>3.7 %</b><span>Micro-loading</span></div></div><div class="metric"><svg><use href="#i-profile"/></svg><div><b>89.5°</b><span>형상 각</span></div></div></div></div>
+  <div class="rv"><p class="small muted" style="margin:0 0 8px">추천: 원통형 이중 코일 + 바이어스 2 MHz · 이온 에너지는 참고 범위 밖이라 판정에서 빼지 않고 표시</p><table class="res"><tr><th>항목</th><th>귀사 목표</th><th>예측값(설치 전)</th><th>판정</th></tr><tr><td>산화막 식각률(트렌치 폭 100 nm)</td><td>500 nm/min 이상</td><td class="n">540 nm/min</td><td><span class="ok">만족</span></td></tr><tr><td>식각률 불균일도</td><td>3 % 이하</td><td class="n">2.69 %</td><td><span class="ok">만족</span></td></tr><tr><td>SiO₂ : PR</td><td>5 : 1 이상</td><td class="n">7.1 : 1</td><td><span class="ok">만족</span></td></tr><tr><td>SiO₂ : ACL</td><td>7 : 1 이상</td><td class="n">7.2 : 1</td><td><span class="ok">만족</span></td></tr><tr><td>Micro-loading</td><td>10 % 이하</td><td class="n">3.7 %</td><td><span class="ok">만족</span></td></tr><tr><td>형상 각</td><td>89° 이상</td><td class="n">89.5°</td><td><span class="ok">만족</span></td></tr><tr><td>측벽 순 쌓임(웨이퍼 반경 6점 최소)</td><td>0 nm/min 이상</td><td class="n">0.17 nm/min</td><td><span class="ok">만족</span></td></tr><tr><td>CD 균일도</td><td>3 % 이하</td><td class="n">0.13 %</td><td><span class="ok">만족</span></td></tr><tr><td>공정 압력</td><td>10–60 mTorr</td><td class="n">10 mTorr</td><td><span class="ok">만족</span></td></tr><tr><td>ACL 식각률(마스크 열기 단계)</td><td>500 nm/min 이상</td><td class="n">695 nm/min</td><td><span class="ok">만족</span></td></tr><tr><td>코일 단자 전압(설계 기준)</td><td>2000 V rms 미만</td><td class="n">1471 V rms</td><td><span class="ok">만족</span></td></tr><tr><td>매처 효율(설계 기준)</td><td>0.85 초과</td><td class="n">소스 0.959 · 바이어스 0.989</td><td><span class="ok">만족</span></td></tr><tr><td>이온 에너지(참고)</td><td>175–307 eV</td><td class="n">672 eV</td><td><span class="na">참고 · 범위 밖</span></td></tr><tr><td>척</td><td>2존 가열식 ESC 바이어스 척</td><td class="n">ESC 바이어스 척 · 가열식은 다루지 않음</td><td><span class="ref">설계 범위 밖</span></td></tr></table></div>
+ </div>
+</div></section>
 
-  <div class="ask"><b>목표를 보내 주시면 적용 범위와 계산 가능 여부를 먼저 알려 드립니다.</b><span><a href="mailto:jheecho1@naver.com">jheecho1@naver.com</a> · <a href="/ko/">한 장으로 →</a></span></div>
+<section id="flat" class="band"><div class="wrap">
+ <div class="sec-head"><div><div class="eyebrow">예시 3 · 게이트 Poly-Si · 패턴 없는 면</div><h2>구조 3안 × 바이어스 주파수 2가지에서 고르기</h2></div>
+ <p class="lead">목표를 모두 만족한 운전 조건 193개 가운데 귀사 목표 항목의 순서로 추천 구조와 레시피를 골랐습니다. 요청에서 제안서까지 약 하루.</p></div>
+ <div class="split" style="grid-template-columns:1fr 1.7fr;align-items:start">
+  <div class="rv flow" style="grid-template-columns:1fr;margin:0">
+   <div class="node"><div class="ic"><svg><use href="#i-target"/></svg></div><b>귀사 목표</b><span>식각률 · 선택비 · 균일도 · 압력</span></div>
+   <div class="node"><div class="ic"><svg><use href="#i-coil"/></svg></div><b>소스 단계</b><span>이온 선속 · 불균일도 · 코일 전압으로 거름</span></div>
+   <div class="node"><div class="ic"><svg><use href="#i-pattern"/></svg></div><b>공정 단계</b><span>가스계마다 운전 격자 계산</span></div>
+   <div class="node end"><div class="ic"><svg><use href="#i-match"/></svg></div><b>RF 단계</b><span>통과한 구조만 매처 설계</span></div>
+  </div>
+  <div class="rv"><p class="small muted" style="margin:0 0 8px">추천: 평판형 이중 코일 + 바이어스 2 MHz</p><table class="res"><tr><th>항목</th><th>귀사 목표</th><th>예측값(설치 전)</th><th>판정</th></tr><tr><td>Poly-Si 식각률</td><td>150 nm/min 이상</td><td class="n">378 nm/min</td><td><span class="ok">만족</span></td></tr><tr><td>Si : SiO₂ 선택비</td><td>30 : 1 이상</td><td class="n">38.3 : 1</td><td><span class="ok">만족</span></td></tr><tr><td>식각률 불균일도</td><td>2.5 % 이하</td><td class="n">1.57 %</td><td><span class="ok">만족</span></td></tr><tr><td>공정 압력</td><td>4–7 mTorr</td><td class="n">7 mTorr</td><td><span class="ok">만족</span></td></tr><tr><td>코일 단자 전압</td><td>2000 V rms 미만</td><td class="n">1281 V rms</td><td><span class="ok">만족</span></td></tr><tr><td>매처 효율</td><td>0.85 초과</td><td class="n">소스 0.956 · 바이어스 0.945</td><td><span class="ok">만족</span></td></tr><tr><td>이온 에너지(참고)</td><td>100–420 eV</td><td class="n">212 eV</td><td><span class="ref">참고 · 범위 안</span></td></tr><tr><td>척</td><td>가열식 ESC 바이어스 척</td><td class="n">가열식은 이번 설계에서 다루지 않음</td><td><span class="ref">설계 범위 밖</span></td></tr></table></div>
+ </div>
+</div></section>
 
-  <div class="foot"><span><a href="/ko/">plasmaagentplatform.com</a> · <a href="/ko/about.html" style="color:#0e9a93;font-weight:600;text-decoration:none">소개</a></span><span>Dr. Jo (조정희) · 2026-11</span></div>
-</div></body></html>
+<section id="rf"><div class="wrap">
+ <div class="sec-head"><div><div class="eyebrow">RF 매칭</div><h2>플라즈마에서 매처 사양까지</h2></div>
+ <p class="lead">같은 플라즈마 계산으로 운전 범위 전체의 매처 출력 임피던스, 스미스 차트 위의 매칭 창, 배선 가이드, 매처 사양(가변 커패시터 범위 · 정격 · 효율)을 오차 폭과 함께 범위로 냅니다. 코일 사이 전력 분배와 매처 손실은 플라즈마로 되돌아가 서로 맞을 때까지 계산됩니다.</p></div>
+ <div class="split" style="grid-template-columns:1.4fr 1fr;align-items:start">
+  <div class="rv"><div class="dark" style="padding:8px"><video src="../assets/demo_match_v310x.mp4" poster="../assets/demo_match_v310x_poster.jpg" autoplay muted loop playsinline style="width:100%;border-radius:10px;display:block"></video></div>
+   <p class="small muted">화면 녹화 — 압력 → 전류비 → 매칭 창 → 배선 가이드. 평판 이중 코일 ICP, N₂. 모델 세부와 가정한 회로 값은 가렸습니다. 약 25초, 무음.</p></div>
+  <div class="rv"><table class="res"><tr><th>제안서에 쓰는 오차 폭</th><th></th></tr>
+   <tr><td>코일 전류(같은 공급 전력)</td><td class="n">±10 %</td></tr>
+   <tr><td>매처 출력 임피던스</td><td class="n">±15 %</td></tr>
+   <tr><td>매처 위치(부품 값이 정해진 매처)</td><td class="n">±12 %p</td></tr>
+   <tr><td>매처 효율(추정)</td><td class="n">±5 %p</td></tr>
+   <tr><td>부품 정격(kV · A rms)</td><td class="n">설계 범위</td></tr></table>
+   <p class="small muted">참고 근거: 장비별 보정 없이 원통형 장비와 블라인드 대조 — 코일 전류 ±2–5 %, 매처 출력 임피던스 ±11 %(일부 구성). 평판형 · CCP 매처 사양은 기본형 완성, 확정은 귀사 설비에서.</p></div>
+ </div>
+</div></section>
+
+<section id="engine" class="band"><div class="wrap">
+ <div class="sec-head"><div><div class="eyebrow">엔진 · Plasma Agent</div><h2>밑에서 엔진이 계산하는 것</h2></div>
+ <p class="lead">모두 일반 설계 · 정규화 값입니다. 추세는 문헌 · 다른 장비 자료와 대조해 ±20 % 안, 절대 밀도는 ×0.5–1.2 범위입니다.</p></div>
+ <div class="split" style="grid-template-columns:1.2fr 1fr;align-items:start">
+  <div class="rv"><div class="dark" style="padding:8px"><video src="../assets/demo_mix_sweep_v391.mp4" poster="../assets/demo_mix_poster_v391.jpg" autoplay muted loop playsinline style="width:100%;border-radius:10px;display:block"></video></div>
+   <p class="small muted">화면 녹화 — 혼합 Ar/N₂/H₂, 평판 이중 코일 ICP, 20 mTorr, 1.5 kW. 분배비(10 → 50 → 90 %)와 가스비를 바꾸면 반경 분포 · 전자온도 · 밀도 · 이온 조성 · 라디칼이 약 0.3초 만에 함께 바뀝니다.</p></div>
+  <div class="rv" style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+   <figure class="card" style="margin:0;padding:8px"><img src="../assets/F1_power_split_profile.png" alt="" style="width:100%;border-radius:8px"><figcaption class="small"><b>F-1</b> 분배비 → 기판면 선속 분포</figcaption></figure>
+   <figure class="card" style="margin:0;padding:8px"><img src="../assets/F2_pressure_power_sweep.png" alt="" style="width:100%;border-radius:8px"><figcaption class="small"><b>F-2</b> 압력 · 파워 스윕 → Tₑ, nₑ 지도</figcaption></figure>
+   <figure class="card" style="margin:0;padding:8px"><img src="../assets/F3_icp_vs_ccp.png" alt="" style="width:100%;border-radius:8px"><figcaption class="small"><b>F-3</b> 같은 조건 ICP vs CCP</figcaption></figure>
+   <figure class="card" style="margin:0;padding:8px"><img src="../assets/F4_treatment_map.png" alt="" style="width:100%;border-radius:8px"><figcaption class="small"><b>F-4</b> 처리 맵 13점(예시)</figcaption></figure>
+  </div>
+ </div>
+</div></section>
+
+<section class="tight"><div class="wrap"><div class="cta-band rv">
+ <div><h2 style="margin:0 0 .3em">목표를 보내 주세요</h2><p>적용 범위와 계산 가능 여부를 먼저 알려 드립니다. 설비 제안서 전체는 비밀유지계약 뒤 드립니다.</p></div>
+ <div style="text-align:right"><a class="btn" href="mailto:jheecho1@naver.com">jheecho1@naver.com</a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+ <span>Plasma Agent Platform · Dr. Jo (조정희)</span><span>특허출원 10-2026-0194058 · 0228206 · 0232295 · 0244244 · 상표출원 Plasma Agent · Plasma Agency</span><span><a href="about.html">소개</a> · <a href="samples.html">샘플 결과</a> · <a href="../samples.html">English</a></span>
+</div></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>
