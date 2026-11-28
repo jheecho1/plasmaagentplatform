@@ -1,182 +1,225 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="robots" content="noindex,nofollow">
+<html lang="en">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Plasma Agent Platform — Start without data, confirm on your tool</title>
-<meta name="description" content="For teams building a plasma process tool with no prior data. You give the process target; we give the tool design — plasma source, RF matching, operating window — every value a prediction before installation, confirmed on your own tool. Plasma Agent (engine) · Plasma Agency (design service).">
+<title>Plasma Agent Platform — from the plasma to the wafer pattern, before the tool is built</title>
+<meta name="description" content="Give us the process target; we compute plasma source, RF matching, operating window and wafer-pattern results before installation and return a tool proposal. Confirmation happens on your own tool.">
 <meta property="og:title" content="Plasma Agent Platform">
-<meta property="og:description" content="Start without data, confirm on your tool — a tool design from a process target, confirmed on your own equipment">
+<meta property="og:description" content="Give us the process target; we compute plasma source, RF matching, operating window and wafer-pattern results before installation and return a tool proposal. Confirmation happens on your own tool.">
 <link rel="canonical" href="https://plasmaagentplatform.com/">
 <link rel="alternate" hreflang="ko" href="https://plasmaagentplatform.com/ko/">
 <link rel="alternate" hreflang="en" href="https://plasmaagentplatform.com/">
 <link rel="alternate" hreflang="x-default" href="https://plasmaagentplatform.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
-<style>
-  @page { size: 297mm 210mm; margin: 0; }
-  html,body{margin:0;background:#f4f6f9;}
-  .wrap{position:relative;width:100%;overflow:hidden;}
-  .scale{position:absolute;top:24px;left:0;width:1600px;height:1170px;transform-origin:top left;box-shadow:0 10px 40px rgba(15,27,51,.10);}
-  body{font-family:"Noto Sans","Noto Sans KR",sans-serif;color:#0f1b33;-webkit-font-smoothing:antialiased;}
-  .page{width:1600px;height:1170px;position:relative;overflow:hidden;background:#fff;}
-  .inner{position:absolute;inset:60px 84px 48px 84px;}
-  /* plasma ring graphic */
-  .ring{position:absolute;right:-40px;top:-120px;width:560px;height:560px;border-radius:50%;
-    background:radial-gradient(circle at 50% 50%, rgba(14,154,147,0) 0 38%, rgba(14,154,147,.10) 46%, rgba(14,154,147,.32) 53%, rgba(14,154,147,.06) 60%, rgba(14,154,147,0) 66%);
-    filter:blur(.3px);}
-  .ring2{position:absolute;right:120px;top:40px;width:240px;height:240px;border-radius:50%;
-    background:radial-gradient(circle, rgba(15,27,51,.10) 0 28%, rgba(15,27,51,0) 62%);}
-  .ring .core{position:absolute;left:50%;top:50%;width:14px;height:14px;margin:-7px;border-radius:50%;background:#0e9a93;box-shadow:0 0 0 10px rgba(14,154,147,.18),0 0 40px rgba(14,154,147,.5);}
-  .eyebrow{font-size:20px;letter-spacing:.3em;color:#6b7891;font-weight:500;text-transform:uppercase;}
-  h1{margin:10px 0 0;font-size:72px;font-weight:700;letter-spacing:-.025em;line-height:1.08;}
-  h1 em{font-style:normal;color:#0e9a93;}
-  .sub{margin-top:16px;font-size:26px;color:#5a6680;font-weight:400;}
-  .stack{position:absolute;left:0;right:0;top:384px;}
-  .agents{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;}
-  .agent{border:1.5px solid #d9dfe8;border-radius:20px;padding:24px 30px 22px;position:relative;background:#fff;}
-  .agent .tag{display:inline-block;font-size:16px;letter-spacing:.14em;font-weight:600;padding:6px 13px;border-radius:999px;margin-bottom:14px;}
-  .now .tag{background:#0e9a93;color:#fff;}
-  .next .tag{background:#e6f4f3;color:#0e9a93;}
-  .last .tag{background:#f1f3f7;color:#6b7891;}
-  .agent h3{margin:0;font-size:34px;font-weight:700;letter-spacing:-.015em;}
-  .agent p{margin:8px 0 0;font-size:21px;white-space:nowrap;line-height:1.45;color:#3b465c;}
-  .agent .who{margin-top:16px;font-size:19px;color:#6b7891;}
-  .agent .dir2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px;}
-  .agent .d{border-top:2.5px solid #0e9a93;padding-top:7px;font-size:16px;color:#3b465c;line-height:1.3;white-space:nowrap;}
-  .agent .d.back{border-top-color:#0f1b33;}
-  .agent .d b{display:block;color:#0f1b33;font-size:17px;font-weight:700;margin-bottom:1px;}
-  .agent .d small{display:block;font-size:14px;color:#6b7891;margin-top:2px;}
-  .agent .who b{color:#0f1b33;font-weight:600;}
-  .conn{height:48px;display:flex;align-items:center;gap:20px;}
-  .conn:before,.conn:after{content:"";flex:1;height:1px;background:#dfe4ec;}
-  .conn span{font-size:17px;color:#6b7891;letter-spacing:.1em;white-space:nowrap;}
-  .layer{border-radius:20px;padding:24px 36px 26px;display:grid;grid-template-columns:360px 1fr;align-items:center;gap:30px;}
-  .layer .name{font-size:15px;letter-spacing:.24em;opacity:.7;font-weight:600;}
-  .layer .brand{font-size:38px;font-weight:700;margin-top:4px;letter-spacing:-.015em;}
-  .layer .role{font-size:17px;line-height:1.4;opacity:.78;margin-top:6px;white-space:nowrap;}
-  .chips{display:flex;gap:14px;}
-  .chip{flex:1 1 0;min-width:0;border-radius:14px;padding:18px 20px;font-size:21px;font-weight:600;line-height:1.3;}
-  .chip small{display:block;font-weight:400;font-size:15px;line-height:1.4;opacity:.8;margin-top:6px;white-space:nowrap;}
-  .agency{background:#e6f4f3;color:#0b3f3c;margin-bottom:14px;}
-  .agency .chip{background:#fff;color:#0b3f3c;}
-  .agency .chip.new{outline:2.5px solid #0e9a93;}
-  .engine{background:#0f1b33;color:#fff;}
-  .engine .chip{background:rgba(255,255,255,.08);color:#fff;}
-  .foot{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;font-size:18px;color:#8a94a8;}
-  .offer{position:absolute;right:0;top:84px;width:560px;border:1.5px solid #d9dfe8;border-radius:18px;padding:16px 24px 14px;background:#fff;box-sizing:border-box;}
-  .offer .t{font-size:14px;letter-spacing:.24em;color:#6b7891;font-weight:600;margin-bottom:6px;}
-  .offer .row{display:flex;align-items:baseline;gap:14px;padding:5px 0;border-top:1px solid #eef1f5;font-size:19px;color:#3b465c;}
-  .offer .row:first-of-type{border-top:0}
-  .offer .row b{font-size:22px;color:#0f1b33;font-weight:700;min-width:190px;}
-  .offer .row b.ag{color:#0b3f3c}
-  .offer .row span{flex:1}
-  .offer .row small{font-size:16px;color:#6b7891;white-space:nowrap}
-  .offer .ask{margin-top:6px;font-size:16px;color:#0e9a93;font-weight:600;}
-  .offer .ask a{color:inherit;text-decoration:none}
-  .anim .offer{opacity:0;transform:translateY(24px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:.75s}
-  .lang{position:absolute;right:0;top:-18px;font-size:16px;letter-spacing:.12em;color:#8a94a8;font-weight:600;}
-  .lang a{color:#0e9a93;text-decoration:none;font-weight:600;}
-  .cta{position:absolute;right:0;top:284px;width:480px;display:flex;gap:16px}
-  .cta a{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 12px;border-radius:12px;font-size:16px;line-height:1.2;font-weight:700;text-decoration:none;letter-spacing:.01em;text-align:left}
-  .cta a span{display:block}
-  .cta a small{display:block;font-size:12.5px;font-weight:500;opacity:.85;margin-top:2px}
-  .cta a.p{background:#0e9a93;color:#fff}
-  .cta a.s{border:2px solid #0f1b33;color:#0f1b33;background:#fff}
-  .cta svg{width:16px;height:16px;flex:0 0 16px}
-  .anim .cta{opacity:0;transform:translateY(24px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:.6s}
-  .mark{position:absolute;right:0;top:14px;text-align:right;font-size:17px;line-height:1.6;color:#8a94a8;}
-  /* animation (presentation mode) */
-  .anim .engine,.anim .agency,.anim .agent,.anim .conn,.anim h1,.anim .sub,.anim .eyebrow,.anim .mark{opacity:0;transform:translateY(24px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards;}
-  .anim .eyebrow{animation-delay:.1s}.anim h1{animation-delay:.25s}.anim .sub{animation-delay:.45s}.anim .mark{animation-delay:.6s}
-  .anim .engine{animation-delay:.9s}.anim .agency{animation-delay:1.5s}.anim .conn{animation-delay:2.0s}
-  .anim .now{animation-delay:2.3s}.anim .next{animation-delay:2.55s}.anim .last{animation-delay:2.8s}
-  
-  @keyframes rise{to{opacity:1;transform:none}}
-  @keyframes pulse{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.04);opacity:1}}
-  /* EN overrides: English runs longer */
-  .agent h3{font-size:31px}
-  .agent p{white-space:normal;font-size:19px;line-height:1.35}
-  .agent .d{white-space:normal;font-size:15px;line-height:1.3}
-  .agent .d b{font-size:16px}
-  .agent .who{font-size:17px}
-  .chip{padding:16px 16px}
-  .chip small{white-space:normal;font-size:14px;line-height:1.35}
-  .layer .role{white-space:normal;font-size:16px}
-  .layer .brand{font-size:36px}
-  .offer .row{gap:10px}
-  .offer .row b{min-width:150px;font-size:20px}
-  .offer .row span{font-size:17px}
-  .offer .row small{white-space:normal;font-size:14px;text-align:right;max-width:170px}
-  .offer .ask{font-size:15px}
-  .conn span{letter-spacing:.06em;font-size:15px}
-  .foot{font-size:15px}
-  .stack{top:352px}
-  .chip small{white-space:nowrap}
-  .layer .role{white-space:nowrap}
-</style></head>
-<body><div class="wrap"><div class="scale"><div class="page">
-  <div class="inner">
-  <div class="lang">EN · <a href="/ko/">KO</a></div>
-  <div class="eyebrow">Plasma Agent Platform</div>
-  <h1>Start without data,<br><em>confirm on your tool</em></h1>
-  <div class="sub">You give the target — we give the tool design, confirmed on your tool</div>
-  <div class="cta"><a class="p" href="/samples.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2l11 6-11 6z" fill="currentColor"/></svg><span>Sample output<small>— see it run</small></span></a><a class="s" href="/about.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1h7l3 3v11H3z M10 1v3h3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5 8h6M5 11h6" stroke="currentColor" stroke-width="1.6"/></svg><span>How we work<small>predictions before installation</small></span></a></div>
-  <div class="mark">KR patents pending 10-2026-0194058 · 10-2026-0228206 · 10-2026-0232295<br>Trademarks pending: Plasma Agent · Plasma Agency</div>
-  <div class="offer">
-    <div class="t">THREE REQUESTS WE TAKE</div>
-    <div class="row"><b>Plasma source</b><span>type · geometry · coil split</span><small>tool makers</small></div>
-    <div class="row"><b>RF matching</b><span>matching window · matcher spec</span><small>RF makers</small></div>
-    <div class="row"><b class="ag">Process</b><span>target → full tool design</span><small>new-process entry</small></div>
-    <div class="ask">Send us your target · <a href="mailto:jheecho1@naver.com">jheecho1@naver.com</a></div>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-logo" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#0F1B33"/><path d="M7 12c3-4 15-4 18 0" stroke="#2FC4BC" stroke-width="2" fill="none" stroke-linecap="round"/><ellipse cx="16" cy="17" rx="7" ry="3.2" fill="#7C6CF0" opacity=".85"/><path d="M8 23h16" stroke="#E8ECF3" stroke-width="2" stroke-linecap="round"/></symbol>
+ <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></symbol>
+ <symbol id="i-spec" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11l2 2 4-4M9 17h7"/></symbol>
+ <symbol id="i-coil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 9h18"/><circle cx="6" cy="5.5" r="1.6"/><circle cx="10" cy="5.5" r="1.6"/><circle cx="14" cy="5.5" r="1.6"/><circle cx="18" cy="5.5" r="1.6"/><path d="M4 21h16M6 12c2 3 10 3 12 0"/><ellipse cx="12" cy="15" rx="6" ry="2" opacity=".5"/></symbol>
+ <symbol id="i-pattern" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 8h4v12h3V8h3v12h3V8h3v12h4"/><path d="M2 20h20" opacity=".5"/><path d="M7.5 3v3M13.5 3v3M19.5 3v3" stroke-dasharray="1.5 1.5"/></symbol>
+ <symbol id="i-match" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><circle cx="16" cy="12" r="5"/><path d="M12 3a9 9 0 0 0 0 18" opacity=".45"/></symbol>
+ <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
+ <symbol id="i-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="9" width="18" height="12" rx="1.5"/><path d="M7 9V5h10v4M8 15h3M14 15h2"/></symbol>
+ <symbol id="i-loop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7H8a4 4 0 0 0 0 8h1"/><path d="M17 4l3 3-3 3"/></symbol>
+ <symbol id="i-ml" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10h8v18h4V10h4v15h4V10h10"/><path d="M11 28h4M19 25h4" stroke-width="3"/></symbol>
+ <symbol id="i-profile" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h10l2 22h4l2-22h10"/><path d="M16 30l-3-6" stroke-dasharray="2 2"/></symbol>
+ <symbol id="i-cd" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 6v24M26 6v24"/><path d="M13 9h10M14 27h8" /><path d="M13 9l2-2M13 9l2 2M23 9l-2-2M23 9l-2 2"/></symbol>
+ <symbol id="i-mask" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="8" width="10" height="6"/><rect x="22" y="8" width="10" height="6"/><path d="M4 14v16h10V14M22 14v16h10V14" opacity=".5"/><path d="M18 4v6" stroke-dasharray="2 2"/></symbol>
+ <symbol id="i-gas" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="12" r="5"/><circle cx="25" cy="11" r="4"/><circle cx="18" cy="25" r="6"/><path d="M15 15l2 5M22 14l-2 6"/></symbol>
+ <symbol id="i-mc" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h9v20h10V10h9"/><path d="M18 3l-3 9 5 6-4 8" stroke-dasharray="2 2"/><circle cx="16" cy="26" r="2" fill="currentColor"/></symbol>
+ <symbol id="i-gate" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 4l12 5v9c0 7-5 12-12 14C11 30 6 25 6 18V9z"/><path d="M12 18l4 4 8-8"/></symbol>
+ <symbol id="i-run" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="6" width="28" height="22" rx="3"/><path d="M9 14h6M9 20h10M23 13l4 3-4 3"/></symbol>
+ <symbol id="i-db" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="18" cy="8" rx="11" ry="4"/><path d="M7 8v18c0 2.2 4.9 4 11 4s11-1.8 11-4V8M7 17c0 2.2 4.9 4 11 4s11-1.8 11-4"/></symbol>
+ <symbol id="i-src" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 12h24"/><circle cx="10" cy="7" r="2"/><circle cx="18" cy="7" r="2"/><circle cx="26" cy="7" r="2"/><path d="M8 30h20M9 16c3 6 15 6 18 0"/></symbol>
+ <symbol id="i-0d" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="18" r="12"/><circle cx="18" cy="18" r="3" fill="currentColor"/><path d="M18 6v4M18 26v4M6 18h4M26 18h4"/></symbol>
+ <symbol id="i-radial" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 28h28"/><path d="M5 24C10 10 26 10 31 24"/><path d="M18 28V14" stroke-dasharray="2 2"/></symbol>
+</svg>
+<header class="top"><div class="wrap">
+ <a class="brand" href="./">Plasma Agent Platform<small>plasmaagentplatform.com</small></a>
+ <nav class="nav">
+  <a class="hide-s" href="samples.html">Samples</a>
+  <a class="hide-s" href="about.html">About</a>
+  <a class="lang" href="ko/">KO</a>
+  <a class="btn" href="mailto:jheecho1@naver.com">Send a target</a>
+ </nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap grid">
+ <div class="intro">
+  <div class="eyebrow">Plasma Agent · Plasma Agency</div>
+  <h1>From process target to tool proposal —<br>from the plasma down to the wafer pattern, computed first</h1>
+  <p class="lead">The physics engine <b>Plasma Agent</b> solves the plasma state from geometry, gas and operating conditions; the design service <b>Plasma Agency</b> chooses source structure, RF matching and operating window on top of it. The feature profile is computed by Monte Carlo from the same plasma values, so micro-loading, profile and CD are judged too. Every value is a prediction before installation, confirmed on your own tool.</p>
+  <div class="cta"><a class="btn" href="samples.html">See samples →</a><a class="btn ghost" href="#arch">Architecture</a></div>
+  <div class="kpis">
+   <div class="kpi"><b>4 types</b><span>ICP · CCP · bias · remote sources in one interface</span></div>
+   <div class="kpi"><b>~0.2 s</b><span>plasma solution per operating point</span></div>
+   <div class="kpi"><b>MC</b><span>feature-scale Monte Carlo — ML · profile · CD</span></div>
+   <div class="kpi"><b>4</b><span>Korean patent applications · 2 trademarks</span></div>
   </div>
+ </div>
+ <div class="stage"><svg viewBox="0 0 560 420" role="img">
+   <defs>
+    <radialGradient id="pg" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#8E80FF" stop-opacity=".95"/><stop offset=".6" stop-color="#6D5BD0" stop-opacity=".45"/><stop offset="1" stop-color="#6D5BD0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="wf" x1="0" x2="1"><stop offset="0" stop-color="#2FC4BC" stop-opacity=".2"/><stop offset=".5" stop-color="#2FC4BC"/><stop offset="1" stop-color="#2FC4BC" stop-opacity=".2"/></linearGradient>
+   </defs>
+   <!-- chamber -->
+   <rect x="40" y="70" width="400" height="290" rx="10" fill="none" stroke="currentColor" stroke-width="2" opacity=".35" style="color:var(--ink)"/>
+   <rect x="40" y="70" width="400" height="18" fill="#B9D7E8" opacity=".55"/>
+   <text x="70" y="30" font-size="12" fill="var(--soft)">Coils · dielectric window</text>
+   <!-- coils -->
+   <g fill="#B2551E">
+    <circle cx="90" cy="56" r="7"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="120" cy="56" r="7"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="220" cy="56" r="7"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="280" cy="56" r="7"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="380" cy="56" r="7"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="410" cy="56" r="7"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle>
+   </g>
+   <!-- plasma -->
+   <ellipse cx="240" cy="175" rx="180" ry="85" fill="url(#pg)"><animate attributeName="ry" values="80;90;80" dur="4.8s" repeatCount="indefinite"/></ellipse>
+   <text x="240" y="180" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" opacity=".9">Plasma</text>
+   <!-- ions -->
+   <g stroke="#2FC4BC" stroke-width="3" stroke-linecap="round">
+    <line x1="135" y1="240" x2="135" y2="250"><animateTransform attributeName="transform" type="translate" values="0,0;0,62" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2.2s" repeatCount="indefinite"/></line>
+    <line x1="195" y1="240" x2="195" y2="250"><animateTransform attributeName="transform" type="translate" values="0,0;0,62" dur="2.2s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2.2s" begin="0.6s" repeatCount="indefinite"/></line>
+    <line x1="255" y1="240" x2="255" y2="250"><animateTransform attributeName="transform" type="translate" values="0,0;0,62" dur="2.2s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2.2s" begin="1.2s" repeatCount="indefinite"/></line>
+    <line x1="315" y1="240" x2="315" y2="250"><animateTransform attributeName="transform" type="translate" values="0,0;0,62" dur="2.2s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2.2s" begin="0.3s" repeatCount="indefinite"/></line>
+    <line x1="365" y1="240" x2="365" y2="250"><animateTransform attributeName="transform" type="translate" values="0,0;0,62" dur="2.2s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2.2s" begin="0.9s" repeatCount="indefinite"/></line>
+   </g>
+   <!-- wafer & chuck -->
+   <rect x="100" y="312" width="280" height="6" rx="2" fill="url(#wf)"/>
+   <rect x="120" y="318" width="240" height="22" rx="3" fill="#8892A6" opacity=".55"/>
+   <text x="240" y="333" text-anchor="middle" font-size="11" fill="#fff">ESC · bias</text>
+   <!-- bias pulse -->
+   <g transform="translate(380,374)"><path d="M0 14h10V2h12v12h10V2h12v12h10" fill="none" stroke="#B2551E" stroke-width="2"><animate attributeName="stroke-dasharray" values="0,200;200,0" dur="4s" repeatCount="indefinite"/></path><text x="0" y="32" font-size="11" fill="var(--soft)">bias pulse</text></g>
+   <!-- zoom inset -->
+   <path d="M300 312 L448 262" stroke="var(--soft)" stroke-dasharray="3 3" opacity=".6"/>
+   <g transform="translate(448,176)">
+    <rect x="0" y="0" width="110" height="88" rx="8" fill="#0E1628"/>
+    <rect x="8" y="30" width="94" height="46" fill="#3E5C8A"/>
+    <rect x="8" y="24" width="22" height="6" fill="#8892A6"/><rect x="44" y="24" width="22" height="6" fill="#8892A6"/><rect x="80" y="24" width="22" height="6" fill="#8892A6"/>
+    <rect x="30" y="24" width="14" height="20" fill="#0E1628"><animate attributeName="height" values="6;46;46" dur="8s" repeatCount="indefinite"/></rect>
+    <rect x="66" y="24" width="14" height="20" fill="#0E1628"><animate attributeName="height" values="6;43;43" dur="8s" repeatCount="indefinite"/></rect>
+    <g fill="#FFB066"><circle cx="37" cy="12" r="1.8"><animate attributeName="cy" values="8;40" dur="2.8s" repeatCount="indefinite"/></circle><circle cx="73" cy="12" r="1.8"><animate attributeName="cy" values="8;38" dur="3.4s" repeatCount="indefinite"/></circle></g>
+    <text x="55" y="16" text-anchor="middle" font-size="10" fill="#AEB9CF">pattern</text>
+   </g>
+  </svg>
+  <span class="tag">Illustration — ICP source · pulsed substrate bias · pattern etch</span></div>
+</div></section>
 
-  <div class="stack">
-    <div class="agents">
-      <div class="agent now"><span class="tag">1 · YOU</span>
-        <h3>Give the target</h3>
-        <p>A process goal is enough to start</p>
-        <div class="who"><b>no tool or process data needed</b> — we agree the spec first</div>
-      </div>
-      <div class="agent next"><span class="tag">2 · WE</span>
-        <h3>Design before hardware</h3>
-        <p>Source, RF matching, operating window</p>
-        <div class="who"><b>predictions before installation</b> — every value traced to its source</div>
-      </div>
-      <div class="agent last"><span class="tag">3 · YOU</span>
-        <h3>Confirm on your tool</h3>
-        <p>Build, measure, and tell us how it matched</p>
-        <div class="who"><b>your data stays with you</b> — we ask only for feedback</div>
-      </div>
-    </div>
-    <div class="conn"><span>TWINPATH · FROM A PROCESS TARGET TO A TOOL DESIGN</span></div>
-    <div class="layer agency">
-      <div><div class="name">DESIGN SERVICE</div><div class="brand">Plasma Agency</div><div class="role">Tool design from your process target</div></div>
-      <div class="chips">
-        <div class="chip">Requirement spec<small>targets · definitions · priorities<br>where each value comes from</small></div>
-        <div class="chip new">Tool proposal<small>source structures compared<br>matching network · matching window</small></div>
-        <div class="chip">Process window<small>pressure · RF power · time<br>prediction before installation</small></div>
-      </div>
-    </div>
-    <div class="layer engine">
-      <div><div class="name">PHYSICS ENGINE</div><div class="brand">Plasma Agent</div><div class="role">Geometry · gas · conditions → plasma state, 0.2 s<br>4 source types, one interface · stated error bands</div></div>
-      <div class="chips">
-        <div class="chip">Database<small>LXCat cross sections →<br>rates · EEDF at run time</small></div>
-        <div class="chip">Source Modules<small>ICP ×3 · CCP · bias · remote<br>geometry → power profile</small></div>
-        <div class="chip">0-D Global Model<small>mixed-gas ion balances →<br>Te · density · radicals · pulsed</small></div>
-        <div class="chip">Radial Profile<small>ring model →<br>wafer flux profile · uniformity</small></div>
-      </div>
-    </div>
+<section id="arch" class="band"><div class="wrap">
+ <div class="sec-head"><div><div class="eyebrow">Platform architecture</div><h2>A design service built on a physics engine</h2></div>
+ <p class="lead">The top layer computes physics; the bottom layer makes design decisions. Fluxes, energies and matching loads from the engine feed each design step, and a structure that misses the target does not go on to the next step.</p></div>
+ <p class="small muted swipe">← swipe to see the whole diagram</p><div class="dark archbox rv"><svg viewBox="0 0 1120 410" role="img" aria-label="Plasma Agent / Plasma Agency architecture" font-family="Noto Sans KR,Noto Sans,sans-serif"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B6B8C"/></marker><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2FC4BC"/></marker><marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#E08A55"/></marker></defs><rect x="8" y="8" width="1104" height="168" rx="14" fill="none" stroke="#2FC4BC" stroke-opacity=".35" stroke-dasharray="5 5"/><text x="24" y="32" font-size="12" font-weight="700" fill="#2FC4BC" letter-spacing="1.5">PLASMA AGENT · PHYSICS ENGINE — geometry · gas · conditions → plasma state</text><rect x="8" y="214" width="1104" height="188" rx="14" fill="none" stroke="#E08A55" stroke-opacity=".4" stroke-dasharray="5 5"/><text x="24" y="238" font-size="12" font-weight="700" fill="#E08A55" letter-spacing="1.5">PLASMA AGENCY · DESIGN SERVICE — process target → tool proposal</text><g transform="translate(20,56)"><rect width="160" height="86" rx="10" fill="#131D33" stroke="#2FC4BC" stroke-width="1.5"/><use href="#i-db" x="12" y="12" width="22" height="22" style="color:#2FC4BC"/><text x="42" y="28" font-size="14" font-weight="700" fill="#E8ECF3">Database</text><text x="12" y="54" font-size="11.5" fill="#9FB0CC">cross sections · rates</text><text x="12" y="71" font-size="11.5" fill="#9FB0CC">source and grade per value</text></g><g transform="translate(200,56)"><rect width="160" height="86" rx="10" fill="#131D33" stroke="#2FC4BC" stroke-width="1.5"/><use href="#i-gas" x="12" y="12" width="22" height="22" style="color:#2FC4BC"/><text x="42" y="28" font-size="14" font-weight="700" fill="#E8ECF3">Gas Module</text><text x="12" y="54" font-size="11.5" fill="#9FB0CC">chained reaction sets</text><text x="12" y="71" font-size="11.5" fill="#9FB0CC">halogen · fluorocarbon · O₂ · N₂</text></g><g transform="translate(380,56)"><rect width="160" height="86" rx="10" fill="#131D33" stroke="#2FC4BC" stroke-width="1.5"/><use href="#i-src" x="12" y="12" width="22" height="22" style="color:#2FC4BC"/><text x="42" y="28" font-size="14" font-weight="700" fill="#E8ECF3">Source Module</text><text x="12" y="54" font-size="11.5" fill="#9FB0CC">ICP planar · cylindrical</text><text x="12" y="71" font-size="11.5" fill="#9FB0CC">CCP · bias · remote</text></g><g transform="translate(560,56)"><rect width="160" height="86" rx="10" fill="#131D33" stroke="#2FC4BC" stroke-width="1.5"/><use href="#i-0d" x="12" y="12" width="22" height="22" style="color:#2FC4BC"/><text x="42" y="28" font-size="14" font-weight="700" fill="#E8ECF3">0-D Global Model</text><text x="12" y="54" font-size="11.5" fill="#9FB0CC">Tₑ · nₑ · ions · radicals</text><text x="12" y="71" font-size="11.5" fill="#9FB0CC">gas mixtures · pulsing</text></g><g transform="translate(740,56)"><rect width="160" height="86" rx="10" fill="#131D33" stroke="#2FC4BC" stroke-width="1.5"/><use href="#i-radial" x="12" y="12" width="22" height="22" style="color:#2FC4BC"/><text x="42" y="28" font-size="14" font-weight="700" fill="#E8ECF3">Radial Profile</text><text x="12" y="54" font-size="11.5" fill="#9FB0CC">flux profile at the wafer</text><text x="12" y="71" font-size="11.5" fill="#9FB0CC">non-uniformity</text></g><g transform="translate(920,56)"><rect width="160" height="86" rx="10" fill="#131D33" stroke="#2FC4BC" stroke-width="1.5"/><use href="#i-match" x="12" y="12" width="22" height="22" style="color:#2FC4BC"/><text x="42" y="28" font-size="14" font-weight="700" fill="#E8ECF3">RF Matching</text><text x="12" y="54" font-size="11.5" fill="#9FB0CC">matcher · splitter · window</text><text x="12" y="71" font-size="11.5" fill="#9FB0CC">component voltage · efficiency</text></g><g transform="translate(20,262)"><rect width="160" height="86" rx="10" fill="#131D33" stroke="#E08A55" stroke-width="1.5"/><use href="#i-spec" x="12" y="12" width="22" height="22" style="color:#E08A55"/><text x="42" y="28" font-size="14" font-weight="700" fill="#E8ECF3">Requirement</text><text x="12" y="54" font-size="11.5" fill="#9FB0CC">your target → criteria</text><text x="12" y="71" font-size="11.5" fill="#9FB0CC">sourced · provisional flags</text></g><g transform="translate(200,262)"><rect width="160" height="86" rx="10" fill="#131D33" stroke="#2FC4BC" stroke-width="1.5"/><use href="#i-loop" x="12" y="12" width="22" height="22" style="color:#2FC4BC"/><text x="42" y="28" font-size="14" font-weight="700" fill="#E8ECF3">Design Loop</text><text x="12" y="54" font-size="11.5" fill="#9FB0CC">structures × operating grid</text><text x="12" y="71" font-size="11.5" fill="#9FB0CC">source → process → RF</text></g><g transform="translate(380,262)"><rect width="160" height="86" rx="10" fill="#131D33" stroke="#2FC4BC" stroke-width="1.5"/><use href="#i-pattern" x="12" y="12" width="22" height="22" style="color:#2FC4BC"/><text x="42" y="28" font-size="14" font-weight="700" fill="#E8ECF3">Process Module</text><text x="12" y="54" font-size="11.5" fill="#9FB0CC">etch rate · selectivity</text><text x="12" y="71" font-size="11.5" fill="#9FB0CC">uniformity · nitridation</text></g><g transform="translate(560,262)"><rect width="160" height="86" rx="10" fill="#131D33" stroke="#9C92F0" stroke-width="1.5"/><use href="#i-mc" x="12" y="12" width="22" height="22" style="color:#9C92F0"/><text x="42" y="28" font-size="14" font-weight="700" fill="#E8ECF3">Feature-scale MC</text><text x="12" y="54" font-size="11.5" fill="#9FB0CC">Monte Carlo on the profile</text><text x="12" y="71" font-size="11.5" fill="#9FB0CC">ML · profile · CD · mask</text></g><g transform="translate(740,262)"><rect width="160" height="86" rx="10" fill="#131D33" stroke="#2FC4BC" stroke-width="1.5"/><use href="#i-match" x="12" y="12" width="22" height="22" style="color:#2FC4BC"/><text x="42" y="28" font-size="14" font-weight="700" fill="#E8ECF3">RF matcher design</text><text x="12" y="54" font-size="11.5" fill="#9FB0CC">source · bias · pulsed</text><text x="12" y="71" font-size="11.5" fill="#9FB0CC">whole operating range</text></g><g transform="translate(920,262)"><rect width="160" height="86" rx="10" fill="#131D33" stroke="#E08A55" stroke-width="1.5"/><use href="#i-doc" x="12" y="12" width="22" height="22" style="color:#E08A55"/><text x="42" y="28" font-size="14" font-weight="700" fill="#E8ECF3">Gates · proposal</text><text x="12" y="54" font-size="11.5" fill="#9FB0CC">number audit · review</text><text x="12" y="71" font-size="11.5" fill="#9FB0CC">completion → 3 documents</text></g><path d="M182 99 L196 99" stroke="#5B6B8C" stroke-width="1.5" marker-end="url(#ar)"/><path d="M182 305 L196 305" stroke="#5B6B8C" stroke-width="1.5" marker-end="url(#ar)"/><path d="M362 99 L376 99" stroke="#5B6B8C" stroke-width="1.5" marker-end="url(#ar)"/><path d="M362 305 L376 305" stroke="#5B6B8C" stroke-width="1.5" marker-end="url(#ar)"/><path d="M542 99 L556 99" stroke="#5B6B8C" stroke-width="1.5" marker-end="url(#ar)"/><path d="M542 305 L556 305" stroke="#5B6B8C" stroke-width="1.5" marker-end="url(#ar)"/><path d="M722 99 L736 99" stroke="#5B6B8C" stroke-width="1.5" marker-end="url(#ar)"/><path d="M722 305 L736 305" stroke="#5B6B8C" stroke-width="1.5" marker-end="url(#ar)"/><path d="M902 99 L916 99" stroke="#5B6B8C" stroke-width="1.5" marker-end="url(#ar)"/><path d="M902 305 L916 305" stroke="#5B6B8C" stroke-width="1.5" marker-end="url(#ar)"/><path d="M460 144 L460 258" stroke="#2FC4BC" stroke-width="1.8" stroke-dasharray="4 4" marker-end="url(#ar2)"/><text x="468" y="206" font-size="11.5" fill="#7FE0D9">flux · energy</text><path d="M640 144 L640 258" stroke="#2FC4BC" stroke-width="1.8" stroke-dasharray="4 4" marker-end="url(#ar2)"/><text x="648" y="206" font-size="11.5" fill="#7FE0D9">Γᵢ · Eᵢ · sheath · Γ_rad</text><path d="M1000 144 L1000 258" stroke="#2FC4BC" stroke-width="1.8" stroke-dasharray="4 4" marker-end="url(#ar2)"/><text x="1008" y="206" font-size="11.5" fill="#7FE0D9">load · matching window</text><path d="M280 348 C 280 392, 100 392, 100 348" fill="none" stroke="#E08A55" stroke-width="1.5" marker-end="url(#ar3)"/><text x="122" y="398" font-size="11" fill="#E08A55">fails → find the cause · re-judge</text><circle r="3.2" fill="#7FE0D9"><animateMotion dur="4.4s" begin="0.00s" repeatCount="indefinite" path="M182 99 L196 99"/></circle><circle r="3.2" fill="#7FE0D9"><animateMotion dur="4.7s" begin="0.74s" repeatCount="indefinite" path="M182 305 L196 305"/></circle><circle r="3.2" fill="#7FE0D9"><animateMotion dur="5.0s" begin="1.48s" repeatCount="indefinite" path="M362 99 L376 99"/></circle><circle r="3.2" fill="#7FE0D9"><animateMotion dur="5.3s" begin="2.22s" repeatCount="indefinite" path="M362 305 L376 305"/></circle><circle r="3.2" fill="#7FE0D9"><animateMotion dur="4.4s" begin="2.96s" repeatCount="indefinite" path="M542 99 L556 99"/></circle><circle r="3.2" fill="#7FE0D9"><animateMotion dur="4.7s" begin="3.70s" repeatCount="indefinite" path="M542 305 L556 305"/></circle><circle r="3.2" fill="#7FE0D9"><animateMotion dur="5.0s" begin="0.44s" repeatCount="indefinite" path="M722 99 L736 99"/></circle><circle r="3.2" fill="#7FE0D9"><animateMotion dur="5.3s" begin="1.18s" repeatCount="indefinite" path="M722 305 L736 305"/></circle><circle r="3.2" fill="#7FE0D9"><animateMotion dur="4.4s" begin="1.92s" repeatCount="indefinite" path="M902 99 L916 99"/></circle><circle r="3.2" fill="#7FE0D9"><animateMotion dur="4.7s" begin="2.66s" repeatCount="indefinite" path="M902 305 L916 305"/></circle><circle r="3.2" fill="#7FE0D9"><animateMotion dur="5.0s" begin="3.40s" repeatCount="indefinite" path="M460 144 L460 258"/></circle><circle r="3.2" fill="#7FE0D9"><animateMotion dur="5.3s" begin="0.14s" repeatCount="indefinite" path="M640 144 L640 258"/></circle><circle r="3.2" fill="#7FE0D9"><animateMotion dur="4.4s" begin="0.88s" repeatCount="indefinite" path="M1000 144 L1000 258"/></circle></svg></div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sec-head"><div><div class="eyebrow">Two products</div><h2>Plasma Agent and Plasma Agency</h2></div></div>
+ <div class="prod">
+  <div class="sheet rv"><div class="hd"><div class="ic"><svg><use href="#i-0d"/></svg></div><div><b>Plasma Agent</b><span>physics engine · software</span></div></div>
+   <dl><dt>Input</dt><dd>source geometry (coil · electrode · tube) · gas and flows · pressure · RF power · pulsing</dd>
+   <dt>Output</dt><dd>electron temperature · density · ion composition · radicals · flux profile at the wafer · non-uniformity · ion energy</dd>
+   <dt>Sources</dt><dd>ICP (planar · cylindrical · dual coil) · CCP · substrate bias · remote</dd>
+   <dt>Gases</dt><dd>extended by chained reaction sets — Ar · N₂ · H₂ · HBr · Cl₂ · NF₃ · O₂ · CₓFᵧ</dd>
+   <dt>RF</dt><dd>matcher · splitter · matching window · component voltage · efficiency, with matching loss fed back into the plasma</dd>
+   <dt>Speed</dt><dd>about 0.2 s per operating point — thousands of structure × condition points compared</dd></dl></div>
+  <div class="sheet rv"><div class="hd"><div class="ic v"><svg><use href="#i-doc"/></svg></div><div><b>Plasma Agency</b><span>design service · process target → tool proposal</span></div></div>
+   <dl><dt>We take</dt><dd>process · film · target numbers · pattern structure — no tool or process data needed</dd>
+   <dt>We return</dt><dd>requirement confirmation · tool proposal · process window</dd>
+   <dt>Inside</dt><dd>source structure comparison · source / bias matchers and matching windows · recommended recipe · pattern results</dd>
+   <dt>Judgement</dt><dd>targets and design criteria judged separately; anything not computed is marked outside the design scope</dd>
+   <dt>Gates</dt><dd>full number audit · rule checks · independent review · completion check before release</dd>
+   <dt>Confirmation</dt><dd>on your tool — what you measure stays with you; only feedback comes back</dd></dl></div>
+ </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <div class="sec-head"><div><div class="eyebrow">Modules</div><h2>The modules behind a design</h2></div><p class="lead">Every design case uses the same modules. Only the flow, gas set and operating grid change between cases, so a new process follows the same path.</p></div>
+ <div class="modgrid">
+  <div class="m2 rv"><svg><use href="#i-db"/></svg><span class="tg">ENGINE</span><b>Database</b><span>process · plasma requirements · source · RF · gas · process models — every value sourced and graded</span></div>
+  <div class="m2 rv"><svg><use href="#i-gas"/></svg><span class="tg">ENGINE</span><b>Gas Module</b><span>chained reaction sets that inherit and extend the previous set, built on one solver core</span></div>
+  <div class="m2 rv"><svg><use href="#i-src"/></svg><span class="tg">ENGINE</span><b>Plasma Source Module</b><span>coil · electrode geometry → absorbed power · coupling efficiency · coil voltage</span></div>
+  <div class="m2 rv"><svg><use href="#i-0d"/></svg><span class="tg">ENGINE</span><b>0-D Global Model</b><span>particle and energy balance → Tₑ · nₑ · ions · radicals, pulse on and off</span></div>
+  <div class="m2 rv"><svg><use href="#i-radial"/></svg><span class="tg">ENGINE</span><b>Radial Profile</b><span>ring model → ion and radical flux profile and non-uniformity at the wafer</span></div>
+  <div class="m2 rv"><svg><use href="#i-match"/></svg><span class="tg">ENGINE</span><b>RF Matching Module</b><span>source matcher + splitter · bias matcher · pulsed matching · corner-case matching window</span></div>
+  <div class="m2 a rv"><svg><use href="#i-pattern"/></svg><span class="tg">AGENCY</span><b>Process Module</b><span>ion-assisted and spontaneous etch, net oxide etch, nitridation — rate · selectivity · uniformity</span></div>
+  <div class="m2 a rv"><svg><use href="#i-mc"/></svg><span class="tg">AGENCY</span><b>Feature-scale MC</b><span>Monte Carlo on the feature cross-section from engine values — ML · profile · CD · mask selectivity</span></div>
+  <div class="m2 a rv"><svg><use href="#i-spec"/></svg><span class="tg">AGENCY</span><b>Spec Module</b><span>your target → judging criteria, with targets, design criteria and reference items kept apart</span></div>
+  <div class="m2 a rv"><svg><use href="#i-loop"/></svg><span class="tg">AGENCY</span><b>Design Loop</b><span>screens source → process → RF; a miss is traced to its cause and re-judged</span></div>
+  <div class="m2 a rv"><svg><use href="#i-gate"/></svg><span class="tg">AGENCY</span><b>Gates</b><span>full number audit · rule registry · independent review · completion check</span></div>
+  <div class="m2 a rv"><svg><use href="#i-run"/></svg><span class="tg">AGENCY</span><b>Runner · Monitor</b><span>recomputes only changed steps and tracks several design flows module by module</span></div>
+ </div>
+</div></section>
+
+<section id="mc"><div class="wrap">
+ <div class="split" style="align-items:start">
+  <div class="rv">
+   <div class="eyebrow">Feature-scale Monte Carlo</div>
+   <h2>Etching the wafer pattern with the plasma the engine solved</h2>
+   <p class="lead">No separate plasma assumptions for the pattern. The values the engine computes for an operating condition go straight to the feature cross-section, and a recipe is chosen only where the actual pattern calculation passes.</p>
+   <div class="mcflow" style="grid-template-columns:1fr 1fr">
+    <div class="mcs"><div class="n">① From the engine</div><b>Plasma values at the wafer</b><span><code>Γᵢ</code> <code>Eᵢ</code> <code>sheath</code> <code>T_g</code> <code>Γ_Br · Γ_F · Γ_O</code></span></div>
+    <div class="mcs"><div class="n">② Wafer loading</div><b>Product flux ↔ etch rate</b><span>product flux from the open area, redeposition included, iterated until consistent</span></div>
+    <div class="mcs"><div class="n">③ Feature cross-section</div><b>Particle tracing</b><span>radicals with sidewall loss probability, ions with angular spread and sheath collisions</span></div>
+    <div class="mcs"><div class="n">④ Surface → judgement</div><b>ML · profile · CD · mask</b><span>a recipe counts only if the worst case over ESC-temperature ends and model assumptions passes</span></div>
+   </div>
   </div>
-  <div class="foot"><span>plasmaagentplatform.com · designed in simulation, confirmed on your tool · <a href="/about.html" style="color:#0e9a93;text-decoration:none;font-weight:600">About</a></span><span>Dr. Jeonghee Jo · <a href="mailto:jheecho1@naver.com" style="color:inherit">jheecho1@naver.com</a> · 2026-11</span></div>
-</div></div></div></div>
-<script>
-(function(){
-  function fit(){var cw=document.documentElement.clientWidth-16,ch=window.innerHeight-48;var s=Math.min(cw/1600,ch/1170,1);
-    var el=document.querySelector('.scale');el.style.transform='scale('+s+')';
-    el.style.left=Math.max(0,(document.documentElement.clientWidth-1600*s)/2)+'px';
-    el.parentNode.style.height=(1170*s+48)+'px';}
-  window.addEventListener('resize',fit);fit();
-  if(location.hash!=='#still'){document.body.classList.add('anim');}
-})();
-</script>
-</body></html>
+  <div class="rv">
+   <div class="canvasbox"><canvas id="etch" width="720" height="420" aria-label="Pattern etch cross-section animation"></canvas>
+    <div class="legend"><span><i style="background:#78F0E6"></i>ions</span><span><i style="background:#FFB066"></i>radicals</span><span><i style="background:#8892A6"></i>mask</span><span><i style="background:#3E5C8A"></i>film</span><span style="margin-left:auto">Illustration — fewer, slower particles</span></div></div>
+   <div class="metrics">
+    <div class="metric"><svg><use href="#i-ml"/></svg><div><b>Micro-loading</b><span>depth gap between open area and narrow features</span></div></div>
+    <div class="metric"><svg><use href="#i-profile"/></svg><div><b>Profile angle</b><span>sidewall deposition − spontaneous etch</span></div></div>
+    <div class="metric"><svg><use href="#i-cd"/></svg><div><b>CD change</b><span>bottom width − top width</span></div></div>
+    <div class="metric"><svg><use href="#i-mask"/></svg><div><b>Mask selectivity</b><span>erodes / builds up (build-up fails)</span></div></div>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <div class="sec-head"><div><div class="eyebrow">Three example requests</div><h2>One platform, different processes</h2></div><p class="lead">Example requests made to show the method. Every value is a prediction before installation; the full tool proposal is shared under NDA.</p></div>
+ <div class="cases">
+  <div class="case rv"><div class="k">Gate poly-Si etch · blanket wafer</div><h3>Planar dual coil + 2 MHz bias</h3>
+   <table><tr><td>Etch rate (≥ 150 nm/min)</td><td>378 nm/min</td></tr><tr><td>Si : SiO₂ (≥ 30 : 1)</td><td>38.3 : 1</td></tr><tr><td>Non-uniformity (≤ 2.5 %)</td><td>1.57 %</td></tr><tr><td>Matcher efficiency (&gt; 0.85)</td><td>0.956 · 0.945</td></tr><tr><td>Conditions meeting all targets</td><td>193</td></tr></table>
+   <div class="foot">3 structures × 2 bias frequencies compared · heated chuck marked outside the design scope</div></div>
+  <div class="case rv" data-toggle='{"lo":{"er":92.2,"ml":4.8,"cd":0.84,"pass":false,"note":"Fails — etch rate short · deposition on the mask"},"rc":{"er":106.3,"ml":6.4,"cd":0.75,"pass":true,"note":"Passes — mask selectivity 86 : 1 (mask erodes)"},"hi":{"er":120.5,"ml":8.0,"cd":0.77,"pass":true,"note":"Passes — mask selectivity 48 : 1 (mask erodes)"}}' data-start="rc">
+   <div class="k">12 nm-class high aspect ratio (18.7) · patterned</div><h3>Continuous bias fails; pulsed bias works</h3>
+   <div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="small muted">Pulse duty</span><div class="toggle"><button data-k="lo">lower</button><button data-k="rc">recipe</button><button data-k="hi">higher</button></div></div>
+   <div class="bars" style="margin-top:4px">
+    <div class="bar" data-m="er" data-max="140" data-lim="100" data-dir="ge" data-u=""><span>Etch rate ≥ 100</span><div class="t"><i></i><u style="left:71.4%"></u></div><span class="v"></span></div>
+    <div class="bar" data-m="ml" data-max="12" data-lim="9" data-dir="le" data-u=" %"><span>ML ≤ 9 %</span><div class="t"><i></i><u style="left:75%"></u></div><span class="v"></span></div>
+    <div class="bar" data-m="cd" data-max="1.3" data-lim="1" data-dir="le" data-u=" nm"><span>CD change ≤ 1</span><div class="t"><i></i><u style="left:76.9%"></u></div><span class="v"></span></div>
+   </div>
+   <p class="verdict small" style="margin:0"></p>
+   <div class="foot">both ESC-temperature ends · worst case · line = target</div></div>
+  <div class="case rv"><div class="k">Oxide trench · two steps</div><h3>Mask open → main etch, one structure</h3>
+   <table><tr><td>Oxide etch rate (≥ 500 nm/min)</td><td>540 nm/min</td></tr><tr><td>Micro-loading (≤ 10 %)</td><td>3.7 %</td></tr><tr><td>Profile angle (≥ 89°)</td><td>89.5°</td></tr><tr><td>Net sidewall build-up (≥ 0)</td><td>0.17 nm/min</td></tr><tr><td>Mask-open etch rate (≥ 500)</td><td>695 nm/min</td></tr></table>
+   <div class="foot">CFₓ main etch · O₂/N₂ mask open · ion energy outside the reference range is flagged</div></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sec-head"><div><div class="eyebrow">How we work</div><h2>Start without data; confirm on your own tool</h2></div></div>
+ <div class="steps">
+  <div class="step you rv"><div class="k">1 · YOU</div><h3>Send your target</h3><p class="muted small">Process · film · target numbers · pattern structure. We first tell you whether it is in range and computable.</p></div>
+  <div class="step rv"><div class="k">2 · US</div><h3>We design before it is built</h3><p class="muted small">Requirement confirmation → tool proposal · process window. Every number traces back to its source.</p></div>
+  <div class="step you rv"><div class="k">3 · YOU</div><h3>Confirm on your tool</h3><p class="muted small">Tell us how well it matched; we feed it back to the module it belongs to and tell you where it landed.</p></div>
+ </div>
+ <div class="cta-band rv" style="margin-top:28px">
+  <div><h2 style="margin:0 0 .3em">Send us your target</h2><p>The full tool proposal (hardware structure · matching network · recipe · process window) is shared under NDA.</p></div>
+  <div style="text-align:right"><a class="btn" href="mailto:jheecho1@naver.com">jheecho1@naver.com</a></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <span>Plasma Agent Platform · Dr. Jeonghee Jo</span><span>Korean patent applications 10-2026-0194058 · 0228206 · 0232295 · 0244244 · Trademark applications Plasma Agent · Plasma Agency</span><span><a href="about.html">About</a> · <a href="samples.html">Samples</a> · <a href="ko/">한국어</a></span>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
